@@ -1,2 +1,3 @@
-# buffet-lugar-de-brincar-0a16d6
-Buffet infantil em Campo Grande, Santos - site oficial
+# Buffet Lugar de Brincar
+
+Site gerado com dados publicos do Google Maps. Layout: Buffet e festas.
